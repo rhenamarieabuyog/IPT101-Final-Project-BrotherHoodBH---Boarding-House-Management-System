@@ -6,7 +6,7 @@ BrotherHood BH is a web system for managing the rooms, tenants, rent payments, a
 
 **Course:** Integrative Programming and Technologies 1, Web Services Application
 <br>**Category:** Hospitality
-<br>**School:** College of Science, University of Eastern Philippines
+<br>**School:** University of Eastern Philippines
 <br>**Section:** BSIT – 3G
 <br>**Instructor:** Ralph Micheal Parane Edralin
 
