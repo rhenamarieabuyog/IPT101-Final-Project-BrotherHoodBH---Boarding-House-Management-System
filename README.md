@@ -21,7 +21,7 @@ BrotherHood BH is a web system for managing the rooms, tenants, rent payments, a
 | Jhunlie Brin | Helped with the database and the project paper |
 | Sofia Yzabelle Espiritu | Helped prepare the project paper |
 
-**Assistance used:** the code was developed with help from Claude, an AI assistant by Anthropic.
+
 
 ## Main features
 
